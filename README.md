@@ -2,6 +2,8 @@
 
 A premium academic reference checking tool featuring a dark-mode dashboard, Google Scholar citation tracking, and detailed metadata via CrossRef.
 
+>This program is designed by Gemini using anti-gravity
+
 ## 🚀 Quick Start (Windows)
 
 The easiest way to run the application is to use the included start script. This script handles:
