@@ -1,0 +1,315 @@
+{
+  "cited_url": "/scholar?cites=17138859523224205345&as_sdt=5,26&sciodt=0,26&hl=zh-CN",
+  "citations": [
+    {
+      "id": "10.1109/tthz.2022.3142965",
+      "title": "Resonant tunneling diodes high-speed terahertz wireless communications-a review",
+      "authors": [
+        {
+          "name": "Davide Cimbri"
+        },
+        {
+          "name": "Jue Wang"
+        },
+        {
+          "name": "Abdullah Al-Khalidi"
+        },
+        {
+          "name": "Edward Wasige"
+        }
+      ],
+      "journal": "IEEE Transactions on Terahertz Science and Technology",
+      "year": 2022,
+      "citation_count": 94,
+      "url": "https://doi.org/10.1109/tthz.2022.3142965",
+      "abstract": "Resonant tunneling diode (RTD) technology is emerging as one of the promising semiconductor-based solid-state technologies for terahertz (THz) wireless communications …",
+      "is_published": true,
+      "impact_factor": null
+    },
+    {
+      "id": "10.1063/1.5016414",
+      "title": "Room temperature microwave oscillations in GaN/AlN resonant tunneling diodes with peak current densities up to 220 kA/cm2",
+      "authors": [
+        {
+          "name": "Jimy Encomendero"
+        },
+        {
+          "name": "Rusen Yan"
+        },
+        {
+          "name": "Amit Verma"
+        },
+        {
+          "name": "S. M. Islam"
+        },
+        {
+          "name": "Vladimir Protasenko"
+        },
+        {
+          "name": "Sergei Rouvimov"
+        },
+        {
+          "name": "Patrick Fay"
+        },
+        {
+          "name": "Debdeep Jena"
+        },
+        {
+          "name": "Huili Grace Xing"
+        }
+      ],
+      "journal": "Applied Physics Letters",
+      "year": 2018,
+      "citation_count": 78,
+      "url": "https://doi.org/10.1063/1.5016414",
+      "abstract": "We report the generation of room temperature microwave oscillations from GaN/AlN resonant tunneling diodes, which exhibit record-high peak current densities. The tunneling …",
+      "is_published": true,
+      "impact_factor": null
+    },
+    {
+      "id": "10.1109/tthz.2016.2592180",
+      "title": "Modeling and simulation of terahertz resonant tunneling diode-based circuits",
+      "authors": [
+        {
+          "name": "Sebastian Diebold"
+        },
+        {
+          "name": "Shunsuke Nakai"
+        },
+        {
+          "name": "Kousuke Nishio"
+        },
+        {
+          "name": "Jaeyoung Kim"
+        },
+        {
+          "name": "Kazuisao Tsuruda"
+        },
+        {
+          "name": "Toshikazu Mukai"
+        },
+        {
+          "name": "Masayuki Fujita"
+        },
+        {
+          "name": "Tadao Nagatsuma"
+        }
+      ],
+      "journal": "IEEE Transactions on Terahertz Science and Technology",
+      "year": 2016,
+      "citation_count": 73,
+      "url": "https://doi.org/10.1109/tthz.2016.2592180",
+      "abstract": "Circuit models of transmission line elements and of a terahertz resonant tunneling diode (RTD) have been developed. The models allow for a reliable design of RTD-based oscillator …",
+      "is_published": true,
+      "impact_factor": null
+    },
+    {
+      "id": "10.1063/1.4944998",
+      "title": "Low-resistance GaN tunnel homojunctions with 150 kA/cm2 current and repeatable negative differential resistance",
+      "authors": [
+        {
+          "name": "Fatih Akyol"
+        },
+        {
+          "name": "Sriram Krishnamoorthy"
+        },
+        {
+          "name": "Yuewei Zhang"
+        },
+        {
+          "name": "Jared Johnson"
+        },
+        {
+          "name": "Jinwoo Hwang"
+        },
+        {
+          "name": "Siddharth Rajan"
+        }
+      ],
+      "journal": "Applied Physics Letters",
+      "year": 2016,
+      "citation_count": 65,
+      "url": "https://doi.org/10.1063/1.4944998",
+      "abstract": "We report GaN n++/p++ interband tunnel junctions with repeatable negative differential resistance and low resistance. Reverse and forward tunneling current densities were …",
+      "is_published": true,
+      "impact_factor": null
+    },
+    {
+      "id": "10.1088/2053-1591/aba818",
+      "title": "Negative resistance, capacitance in Mn/SiO2/p-Si MOS structure",
+      "authors": [
+        {
+          "name": "A Ashery"
+        },
+        {
+          "name": "Mohamed M M Elnasharty"
+        },
+        {
+          "name": "Ahmed Asaad I Khalil"
+        },
+        {
+          "name": "A A Azab"
+        }
+      ],
+      "journal": "Materials Research Express",
+      "year": 2020,
+      "citation_count": 29,
+      "url": "https://doi.org/10.1088/2053-1591/aba818",
+      "abstract": "In this work is that we have manufactured a new structure that had not been studied by researchers before. This structure is Mn/SiO 2/Si was synthesised by liquid phase epitaxy …",
+      "is_published": true,
+      "impact_factor": null
+    },
+    {
+      "id": "10.1038/s41598-025-90265-z",
+      "title": "Light-induced negative differential resistance and neural oscillations in neuromorphic photonic semiconductor micropillar sensory neurons",
+      "authors": [
+        {
+          "name": "Bejoys Jacob"
+        },
+        {
+          "name": "Juan Silva"
+        },
+        {
+          "name": "José M. L. Figueiredo"
+        },
+        {
+          "name": "Jana B. Nieder"
+        },
+        {
+          "name": "Bruno Romeira"
+        }
+      ],
+      "journal": "Scientific Reports",
+      "year": null,
+      "citation_count": 5,
+      "url": "https://doi.org/10.1038/s41598-025-90265-z",
+      "abstract": "Neuromorphic systems, inspired by nature, are sought to efficiently process analogue inputs in real and complex environments. This could lead to ultralow-power in-sensor intelligent …",
+      "is_published": true,
+      "impact_factor": null
+    },
+    {
+      "id": "10.1109/tmtt.2019.2939321",
+      "title": "Accurate small-signal equivalent circuit modeling of resonant tunneling diodes to 110 GHz",
+      "authors": [
+        {
+          "name": "Razvan Morariu"
+        },
+        {
+          "name": "Jue Wang"
+        },
+        {
+          "name": "Andrei Catalin Cornescu"
+        },
+        {
+          "name": "Abdullah Al-Khalidi"
+        },
+        {
+          "name": "Afesomeh Ofiare"
+        },
+        {
+          "name": "Jose M. L. Figueiredo"
+        },
+        {
+          "name": "Edward Wasige"
+        }
+      ],
+      "journal": "IEEE Transactions on Microwave Theory and Techniques",
+      "year": 2019,
+      "citation_count": 27,
+      "url": "https://doi.org/10.1109/tmtt.2019.2939321",
+      "abstract": "This article presents a novel, on-wafer deembedding technique for the accurate small-signal equivalent circuit modeling of resonant tunneling diodes (RTDs). The approach is applicable …",
+      "is_published": true,
+      "impact_factor": null
+    },
+    {
+      "id": "10.1088/978-0-7503-5714-2",
+      "title": "Resonant tunnelling diode photonics devices and applications",
+      "authors": [
+        {
+          "name": "Charlie Ironside"
+        },
+        {
+          "name": "Bruno Romeira"
+        },
+        {
+          "name": "José Figueiredo"
+        }
+      ],
+      "journal": null,
+      "year": null,
+      "citation_count": 24,
+      "url": "https://doi.org/10.1088/978-0-7503-5714-2",
+      "abstract": "The resonant tunnelling diode (RTD) is a semiconductor device that can act as the highest speed electronic amplifier and oscillator (bandwidth> 1 THz). It is made using ultrathin (< 10 …",
+      "is_published": true,
+      "impact_factor": null
+    },
+    {
+      "id": "10.1109/iwmts49292.2020.9166270",
+      "title": "Large-signal modelling of sub-THz InP triple-barrier resonant tunneling diodes",
+      "authors": [
+        {
+          "name": "S. Clochiatti"
+        },
+        {
+          "name": "K. Aikawa"
+        },
+        {
+          "name": "K. Arzi"
+        },
+        {
+          "name": "E. Mutlu"
+        },
+        {
+          "name": "M. Suhara"
+        },
+        {
+          "name": "N. Weimann"
+        },
+        {
+          "name": "W. Prost"
+        }
+      ],
+      "journal": "2020 Third International Workshop on Mobile Terahertz Systems (IWMTS)",
+      "year": 2020,
+      "citation_count": 22,
+      "url": "https://doi.org/10.1109/iwmts49292.2020.9166270",
+      "abstract": "A large-signal equivalent circuit model is developed for ultra-high frequency signal generation and detection provided by an InP triple barrier resonant tunneling diode. On …",
+      "is_published": true,
+      "impact_factor": null
+    },
+    {
+      "id": "10.1109/tmtt.2019.2916602",
+      "title": "High-efficiency bias stabilization for resonant tunneling diode oscillators",
+      "authors": [
+        {
+          "name": "Andrei Catalin Cornescu"
+        },
+        {
+          "name": "Razvan Morariu"
+        },
+        {
+          "name": "Afesomeh Ofiare"
+        },
+        {
+          "name": "Abdullah Al-Khalidi"
+        },
+        {
+          "name": "Jue Wang"
+        },
+        {
+          "name": "Jose M. L. Figueiredo"
+        },
+        {
+          "name": "Edward Wasige"
+        }
+      ],
+      "journal": "IEEE Transactions on Microwave Theory and Techniques",
+      "year": 2019,
+      "citation_count": 23,
+      "url": "https://doi.org/10.1109/tmtt.2019.2916602",
+      "abstract": "We report on high-efficiency, high-power, and low-phase-noise resonant tunneling diode (RTD) oscillators operating at around 30 GHz. By employing a bias stabilization network …",
+      "is_published": true,
+      "impact_factor": null
+    }
+  ]
+}

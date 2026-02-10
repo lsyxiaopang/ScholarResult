@@ -1,0 +1,291 @@
+{
+  "cited_url": "/scholar?cites=7247285194151206140&as_sdt=5,26&sciodt=0,26&hl=zh-CN",
+  "citations": [
+    {
+      "id": "https://arxiv.org/abs/2410.23670",
+      "title": "Radiation forces and torques in optics and acoustics",
+      "authors": [
+        {
+          "name": "I Toftul"
+        },
+        {
+          "name": "S Golat"
+        },
+        {
+          "name": "FJ Rodríguez"
+        }
+      ],
+      "journal": "Fortuño, F Nori…",
+      "year": null,
+      "citation_count": 21,
+      "url": "https://arxiv.org/abs/2410.23670",
+      "abstract": "The mechanical action of various kinds of waves has been recognized for several centuries. The first tide of scientific interest in wave-induced forces and torques emerged at the turn of …",
+      "is_published": true,
+      "impact_factor": null
+    },
+    {
+      "id": "https://www.nature.com/articles/s41467-025-62006-3",
+      "title": "Acoustophoretic system for seed separation on conveyor belts",
+      "authors": [
+        {
+          "name": "J Hardwick"
+        },
+        {
+          "name": "Z Morgan"
+        },
+        {
+          "name": "R Hirayama"
+        }
+      ],
+      "journal": "Nature Communications",
+      "year": 2025,
+      "citation_count": 2,
+      "url": "https://www.nature.com/articles/s41467-025-62006-3",
+      "abstract": "Seed sorting on conveyor belts is a vital part of the modern agriculture industry, allowing for substandard seeds to be identified and ejected before germination. Conventional sorting …",
+      "is_published": true,
+      "impact_factor": null
+    },
+    {
+      "id": "https://pubs.acs.org/doi/abs/10.1021/acsnano.5c13123",
+      "title": "Optothermal Ice–Water Interface Management for Cross-Scale Enrichment and Molecular Sensing",
+      "authors": [
+        {
+          "name": "Y Peng"
+        },
+        {
+          "name": "J Zhou"
+        },
+        {
+          "name": "J Chen"
+        },
+        {
+          "name": "P Du"
+        },
+        {
+          "name": "Z Jin"
+        },
+        {
+          "name": "X Dai"
+        },
+        {
+          "name": "Y Zhong…"
+        }
+      ],
+      "journal": "ACS …",
+      "year": 2025,
+      "citation_count": 1,
+      "url": "https://pubs.acs.org/doi/abs/10.1021/acsnano.5c13123",
+      "abstract": "Precise and scalable enrichment of dispersed analytes is vital for biosensing, environmental monitoring, and nanomaterial processing. However, current methods often lack versatility …",
+      "is_published": true,
+      "impact_factor": null
+    },
+    {
+      "id": "https://pubs.acs.org/doi/abs/10.1021/acs.nanolett.5c00406",
+      "title": "High-Speed Sorting of Sub-20 nm Chiral Particles via Toroidal-Enhanced Separated Potential Wells",
+      "authors": [
+        {
+          "name": "J Zhang"
+        },
+        {
+          "name": "T He"
+        },
+        {
+          "name": "C Li"
+        },
+        {
+          "name": "C Lu"
+        },
+        {
+          "name": "C Lai"
+        },
+        {
+          "name": "Q Song"
+        },
+        {
+          "name": "Z Wang…"
+        }
+      ],
+      "journal": "Nano Letters",
+      "year": 2025,
+      "citation_count": 7,
+      "url": "https://pubs.acs.org/doi/abs/10.1021/acs.nanolett.5c00406",
+      "abstract": "Enantioselective sorting at the nanoscale is highly significant in fields such as medical research, material science, and drug development. However, previous studies mainly focus …",
+      "is_published": true,
+      "impact_factor": null
+    },
+    {
+      "id": "https://www.nature.com/articles/s41467-025-67928-6",
+      "title": "Controlling the sign of optical forces using metaoptics",
+      "authors": [
+        {
+          "name": "A Afridi"
+        },
+        {
+          "name": "B Melo"
+        },
+        {
+          "name": "N Meyer"
+        },
+        {
+          "name": "R Quidant"
+        }
+      ],
+      "journal": "Nature Communications",
+      "year": 2026,
+      "citation_count": 1,
+      "url": "https://www.nature.com/articles/s41467-025-67928-6",
+      "abstract": "Precise manipulation of small objects using light holds transformative potential across diverse fields. While research in optical trapping and manipulation predominantly relies on …",
+      "is_published": true,
+      "impact_factor": null
+    },
+    {
+      "id": "https://www.sciencedirect.com/science/article/pii/S0009250925009431",
+      "title": "Microfluidic technology for cleaner production in microchemical engineering: design, fabrication and application panorama",
+      "authors": [
+        {
+          "name": "J Zheng"
+        },
+        {
+          "name": "Y Niu"
+        },
+        {
+          "name": "N Li"
+        },
+        {
+          "name": "Y Ren"
+        },
+        {
+          "name": "S Ju"
+        }
+      ],
+      "journal": "Chemical Engineering Science",
+      "year": 2025,
+      "citation_count": 1,
+      "url": "https://www.sciencedirect.com/science/article/pii/S0009250925009431",
+      "abstract": "With the acceleration of the global industrialization process, the traditional production mode is facing the huge challenge of resource consumption and environmental pollution. As a …",
+      "is_published": true,
+      "impact_factor": null
+    },
+    {
+      "id": "https://onlinelibrary.wiley.com/doi/abs/10.1002/lpor.202502167",
+      "title": "On‐Demand Longitudinal Transformations of Light Beams via an Amplitude‐Phase‐Decoupled Pancharatnam‐Berry Phase Element",
+      "authors": [
+        {
+          "name": "Y Zou"
+        },
+        {
+          "name": "Y Li"
+        },
+        {
+          "name": "J Yan"
+        },
+        {
+          "name": "H Liu"
+        },
+        {
+          "name": "Y Zhang…"
+        }
+      ],
+      "journal": "Laser & Photonics …",
+      "year": 2025,
+      "citation_count": 3,
+      "url": "https://onlinelibrary.wiley.com/doi/abs/10.1002/lpor.202502167",
+      "abstract": "To overcome the inherent phase‐only modulation limitation of conventional Pancharatnam‐Berry (PB) phase elements, we propose a checkerboard‐encoded design that enables …",
+      "is_published": true,
+      "impact_factor": null
+    },
+    {
+      "id": "https://advanced.onlinelibrary.wiley.com/doi/abs/10.1002/adom.202501601",
+      "title": "Switchable Graphene‐Based Opto‐Thermoelectric Tweezers with Ultralow‐Power Operation",
+      "authors": [
+        {
+          "name": "Y Chen"
+        },
+        {
+          "name": "X Xie"
+        },
+        {
+          "name": "J Zhou"
+        },
+        {
+          "name": "Z Ju"
+        },
+        {
+          "name": "C Zhang…"
+        }
+      ],
+      "journal": "Advanced Optical …",
+      "year": 2025,
+      "citation_count": 1,
+      "url": "https://advanced.onlinelibrary.wiley.com/doi/abs/10.1002/adom.202501601",
+      "abstract": "The opto‐thermoelectric tweezers, which leverage light‐induced localized temperature gradients and macroscopic charge distributions, offer an energy‐efficient approach for the …",
+      "is_published": true,
+      "impact_factor": null
+    },
+    {
+      "id": "https://www.mdpi.com/2079-6374/15/8/541",
+      "title": "Fluorescence Imaging-Activated Microfluidic Particle Sorting Using Optical Tweezers",
+      "authors": [
+        {
+          "name": "Y Wang"
+        },
+        {
+          "name": "X Dai"
+        },
+        {
+          "name": "Q Jiang"
+        },
+        {
+          "name": "H Fan"
+        },
+        {
+          "name": "T Li"
+        },
+        {
+          "name": "X Xia"
+        },
+        {
+          "name": "Y Dou…"
+        }
+      ],
+      "journal": "Biosensors",
+      "year": 2025,
+      "citation_count": 2,
+      "url": "https://www.mdpi.com/2079-6374/15/8/541",
+      "abstract": "The precise and efficient sorting of microscopic particles is critical in diverse fields, including biomedical diagnostics, drug development, and environmental monitoring. Fluorescence …",
+      "is_published": true,
+      "impact_factor": null
+    },
+    {
+      "id": "https://pubs.acs.org/doi/abs/10.1021/acsnano.5c16660",
+      "title": "Chirality-Enabled Collective Alignment of Plasmonic Nanochains: All-Optical Control by an Unfocused Laser Beam",
+      "authors": [
+        {
+          "name": "X Ma"
+        },
+        {
+          "name": "H Huang"
+        },
+        {
+          "name": "H Mao"
+        },
+        {
+          "name": "Y Ji"
+        },
+        {
+          "name": "X Wu"
+        },
+        {
+          "name": "TH Zhang…"
+        }
+      ],
+      "journal": "ACS …",
+      "year": 2025,
+      "citation_count": 0,
+      "url": "https://pubs.acs.org/doi/abs/10.1021/acsnano.5c16660",
+      "abstract": "Optical alignment of anisotropic nanoparticles in a fluidic environment poses a significant challenge, often requiring complex light-field engineering to overcome disruptive Brownian …",
+      "is_published": true,
+      "impact_factor": null
+    }
+  ]
+}

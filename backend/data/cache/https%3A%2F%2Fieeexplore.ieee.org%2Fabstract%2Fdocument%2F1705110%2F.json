@@ -1,0 +1,300 @@
+{
+  "cited_url": "/scholar?cites=7567904916680440503&as_sdt=5,26&sciodt=0,26&hl=zh-CN",
+  "citations": [
+    {
+      "id": "10.1063/1.2718761",
+      "title": "The physics of semiconductors: an introduction including devices and nanophysics",
+      "authors": [
+        {
+          "name": "John H. Weaver"
+        }
+      ],
+      "journal": "Physics Today",
+      "year": 2007,
+      "citation_count": 1612,
+      "url": "https://doi.org/10.1063/1.2718761",
+      "abstract": "One of the simplest1 semiconductor devices is the diode. It is a so-called twoterminal device, ie a device with two leads. The most prominent property of a diode is the rectifying current …",
+      "is_published": true,
+      "impact_factor": null
+    },
+    {
+      "id": "10.1063/1.4966283",
+      "title": "High current density 2D/3D MoS2/GaN Esaki tunnel diodes",
+      "authors": [
+        {
+          "name": "Sriram Krishnamoorthy"
+        },
+        {
+          "name": "Edwin W. Lee"
+        },
+        {
+          "name": "Choong Hee Lee"
+        },
+        {
+          "name": "Yuewei Zhang"
+        },
+        {
+          "name": "William D. McCulloch"
+        },
+        {
+          "name": "Jared M. Johnson"
+        },
+        {
+          "name": "Jinwoo Hwang"
+        },
+        {
+          "name": "Yiying Wu"
+        },
+        {
+          "name": "Siddharth Rajan"
+        }
+      ],
+      "journal": "Applied Physics Letters",
+      "year": 2016,
+      "citation_count": 90,
+      "url": "https://doi.org/10.1063/1.4966283",
+      "abstract": "The integration of two-dimensional materials such as transition metal dichalcogenides with bulk semiconductors offer interesting opportunities for 2D/3D heterojunction-based device …",
+      "is_published": true,
+      "impact_factor": null
+    },
+    {
+      "id": "10.1063/1.4944998",
+      "title": "Low-resistance GaN tunnel homojunctions with 150 kA/cm2 current and repeatable negative differential resistance",
+      "authors": [
+        {
+          "name": "Fatih Akyol"
+        },
+        {
+          "name": "Sriram Krishnamoorthy"
+        },
+        {
+          "name": "Yuewei Zhang"
+        },
+        {
+          "name": "Jared Johnson"
+        },
+        {
+          "name": "Jinwoo Hwang"
+        },
+        {
+          "name": "Siddharth Rajan"
+        }
+      ],
+      "journal": "Applied Physics Letters",
+      "year": 2016,
+      "citation_count": 65,
+      "url": "https://doi.org/10.1063/1.4944998",
+      "abstract": "We report GaN n++/p++ interband tunnel junctions with repeatable negative differential resistance and low resistance. Reverse and forward tunneling current densities were …",
+      "is_published": true,
+      "impact_factor": null
+    },
+    {
+      "id": "10.1109/tmtt.2019.2916602",
+      "title": "High-efficiency bias stabilization for resonant tunneling diode oscillators",
+      "authors": [
+        {
+          "name": "Andrei Catalin Cornescu"
+        },
+        {
+          "name": "Razvan Morariu"
+        },
+        {
+          "name": "Afesomeh Ofiare"
+        },
+        {
+          "name": "Abdullah Al-Khalidi"
+        },
+        {
+          "name": "Jue Wang"
+        },
+        {
+          "name": "Jose M. L. Figueiredo"
+        },
+        {
+          "name": "Edward Wasige"
+        }
+      ],
+      "journal": "IEEE Transactions on Microwave Theory and Techniques",
+      "year": 2019,
+      "citation_count": 23,
+      "url": "https://doi.org/10.1109/tmtt.2019.2916602",
+      "abstract": "We report on high-efficiency, high-power, and low-phase-noise resonant tunneling diode (RTD) oscillators operating at around 30 GHz. By employing a bias stabilization network …",
+      "is_published": true,
+      "impact_factor": null
+    },
+    {
+      "id": "10.1109/ted.2010.2091507",
+      "title": "DC characterization of tunnel diodes under stable non-oscillatory circuit conditions",
+      "authors": [
+        {
+          "name": "Liquan Wang"
+        },
+        {
+          "name": "José M. L. Figueiredo"
+        },
+        {
+          "name": "Charles N. Ironside"
+        },
+        {
+          "name": "Edward Wasige"
+        }
+      ],
+      "journal": "IEEE Transactions on Electron Devices",
+      "year": 2011,
+      "citation_count": 51,
+      "url": "https://doi.org/10.1109/ted.2010.2091507",
+      "abstract": "A common problem in designing with Esaki tunneling diodes in circuits is parasitic oscillations, which occur when these devices are biased in their negative differential …",
+      "is_published": true,
+      "impact_factor": null
+    },
+    {
+      "id": "10.1109/jqe.2007.898847",
+      "title": "Investigation into the integration of a resonant tunnelling diode and an optical communications laser: Model and experiment",
+      "authors": [
+        {
+          "name": "T.J. Slight"
+        },
+        {
+          "name": "C.N. Ironside"
+        }
+      ],
+      "journal": "IEEE Journal of Quantum Electronics",
+      "year": 2007,
+      "citation_count": 48,
+      "url": "https://doi.org/10.1109/jqe.2007.898847",
+      "abstract": "A resonant tunnelling diode has been monolithically integrated with an optical communications laser [the resonant tunnelling diode (RTD-LD)] to form a simple …",
+      "is_published": true,
+      "impact_factor": null
+    },
+    {
+      "id": "10.59277/romjphys.2024.69.609",
+      "title": "Influence of microwave and magnetic fields on the electrophysical parameters of a tunnel diode",
+      "authors": [
+        {
+          "name": ""
+        },
+        {
+          "name": "P.R. BERGER"
+        },
+        {
+          "name": "G. GULYAMOV"
+        },
+        {
+          "name": ""
+        },
+        {
+          "name": "M.G. DADAMIRZAEV"
+        },
+        {
+          "name": ""
+        },
+        {
+          "name": "M.K UKTAMOVA"
+        },
+        {
+          "name": ""
+        },
+        {
+          "name": "S.R. BOIDEDAEV"
+        },
+        {
+          "name": ""
+        }
+      ],
+      "journal": "Romanian Journal of Physics",
+      "year": 2024,
+      "citation_count": 6,
+      "url": "https://doi.org/10.59277/romjphys.2024.69.609",
+      "abstract": "In this paper, we studied the effect of an electromagnetic field of an ultrahigh frequency on the I–V characteristics of tunnel diodes. The influence of thermionic current on the change in …",
+      "is_published": true,
+      "impact_factor": null
+    },
+    {
+      "id": "10.1109/ted.2010.2068395",
+      "title": "Very High Room-temperature peak-to-valley current ratio in Si Esaki tunneling diodes (March 2010)",
+      "authors": [
+        {
+          "name": "Michael Oehme"
+        },
+        {
+          "name": "Marko Sarlija"
+        },
+        {
+          "name": "Daniel Hahnel"
+        },
+        {
+          "name": "Mathias Kaschel"
+        },
+        {
+          "name": "Jens Werner"
+        },
+        {
+          "name": "E. Kasper"
+        },
+        {
+          "name": "J. Schulze"
+        }
+      ],
+      "journal": "IEEE Transactions on Electron Devices",
+      "year": 2010,
+      "citation_count": 33,
+      "url": "https://doi.org/10.1109/ted.2010.2068395",
+      "abstract": "Current density-voltage characteristics of Si p+-in+ Esaki tunneling diodes are presented, which are grown with low-temperature molecular beam epitaxy. The Esaki structures are …",
+      "is_published": true,
+      "impact_factor": null
+    },
+    {
+      "id": "10.1109/ted.2021.3086086",
+      "title": "High band-to-band tunneling current in InAs/GaSb heterojunction esaki diodes by the enhancement of electric fields close to the Mesa sidewalls",
+      "authors": [
+        {
+          "name": "Wei-Chih Hou"
+        },
+        {
+          "name": "Pao-Chuan Shih"
+        },
+        {
+          "name": "Hao-Hsiung Lin"
+        },
+        {
+          "name": "Barry Bing-Ruey Wu"
+        },
+        {
+          "name": "Jiun-Yun Li"
+        }
+      ],
+      "journal": "IEEE Transactions on Electron Devices",
+      "year": 2021,
+      "citation_count": 9,
+      "url": "https://doi.org/10.1109/ted.2021.3086086",
+      "abstract": "InAs/GaSb heterojunction Esaki diodes with a high peak current density of 9 MA/cm 2 are demonstrated. Negative differential resistance (NDR) is achieved from 300 to 4 K, showing …",
+      "is_published": true,
+      "impact_factor": null
+    },
+    {
+      "id": "10.1364/ltst.2012.sth3a.3",
+      "title": "Reliable design of tunnel diode and resonant tunnelling diode based microwave sources",
+      "authors": [
+        {
+          "name": "C. Sydlo"
+        },
+        {
+          "name": "M. Feiginov"
+        },
+        {
+          "name": "O. Cojocari"
+        },
+        {
+          "name": "P. Meissner"
+        }
+      ],
+      "journal": "International Photonics and Optoelectronics Meetings",
+      "year": 2012,
+      "citation_count": 22,
+      "url": "https://doi.org/10.1364/ltst.2012.sth3a.3",
+      "abstract": "This thesis describes the reliable design of tunnel diode and resonant tunneling diode (RTD) oscillator circuits. The challenges of designing with tunnel diodes and RTDs are …",
+      "is_published": true,
+      "impact_factor": null
+    }
+  ]
+}

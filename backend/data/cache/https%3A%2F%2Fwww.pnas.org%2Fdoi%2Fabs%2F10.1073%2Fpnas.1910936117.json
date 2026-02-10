@@ -1,0 +1,252 @@
+{
+  "cited_url": "/scholar?cites=17753155380276878213&as_sdt=5,26&sciodt=0,26&hl=zh-CN",
+  "citations": [
+    {
+      "id": "10.1038/s42254-022-00440-8",
+      "title": "Ising machines as hardware solvers of combinatorial optimization problems",
+      "authors": [
+        {
+          "name": "Naeimeh Mohseni"
+        },
+        {
+          "name": "Peter L. McMahon"
+        },
+        {
+          "name": "Tim Byrnes"
+        }
+      ],
+      "journal": "Nature Reviews Physics",
+      "year": null,
+      "citation_count": 685,
+      "url": "https://doi.org/10.1038/s42254-022-00440-8",
+      "abstract": "Ising machines are hardware solvers that aim to find the absolute or approximate ground states of the Ising model. The Ising model is of fundamental computational interest because …",
+      "is_published": true,
+      "impact_factor": null
+    },
+    {
+      "id": "10.1103/ctp2-zwyr",
+      "title": "Spin-glass dynamics: Experiment, theory, and simulation",
+      "authors": [
+        {
+          "name": "E. D. Dahlberg"
+        },
+        {
+          "name": "I. González-Adalid Pemartín"
+        },
+        {
+          "name": "E. Marinari"
+        },
+        {
+          "name": "G. Parisi"
+        },
+        {
+          "name": "F. Ricci-Tersenghi"
+        },
+        {
+          "name": "V. Martin-Mayor"
+        },
+        {
+          "name": "J. Moreno-Gordo"
+        },
+        {
+          "name": "R. L. Orbach"
+        },
+        {
+          "name": "I. Paga"
+        },
+        {
+          "name": "J. J. Ruiz-Lorenzo"
+        },
+        {
+          "name": "D. Yllanes"
+        }
+      ],
+      "journal": "Reviews of Modern Physics",
+      "year": null,
+      "citation_count": 7,
+      "url": "https://doi.org/10.1103/ctp2-zwyr",
+      "abstract": "The study of spin-glass dynamics, long considered the paradigmatic complex system, has reached important milestones. The availability of high-quality single crystals has allowed the …",
+      "is_published": true,
+      "impact_factor": null
+    },
+    {
+      "id": "10.1103/PhysRevE.108.034113",
+      "title": "Anomalous diffusion, nonergodicity, non-Gaussianity, and aging of fractional Brownian motion with nonlinear clocks",
+      "authors": [
+        {
+          "name": "Yingjie Liang"
+        },
+        {
+          "name": "Wei Wang"
+        },
+        {
+          "name": "Ralf Metzler"
+        },
+        {
+          "name": "Andrey G. Cherstvy"
+        }
+      ],
+      "journal": "Physical Review E",
+      "year": null,
+      "citation_count": 66,
+      "url": "https://doi.org/10.1103/physreve.108.034113",
+      "abstract": "How do nonlinear clocks in time and/or space affect the fundamental properties of a stochastic process? Specifically, how precisely may ergodic processes such as fractional …",
+      "is_published": true,
+      "impact_factor": null
+    },
+    {
+      "id": "10.1038/s42005-021-00768-0",
+      "title": "Scaling advantage of chaotic amplitude control for high-performance combinatorial optimization",
+      "authors": [
+        {
+          "name": "Timothée Leleu"
+        },
+        {
+          "name": "Farad Khoyratee"
+        },
+        {
+          "name": "Timothée Levi"
+        },
+        {
+          "name": "Ryan Hamerly"
+        },
+        {
+          "name": "Takashi Kohno"
+        },
+        {
+          "name": "Kazuyuki Aihara"
+        }
+      ],
+      "journal": "Communications Physics",
+      "year": null,
+      "citation_count": 70,
+      "url": "https://doi.org/10.1038/s42005-021-00768-0",
+      "abstract": "The development of physical simulators, called Ising machines, that sample from low energy states of the Ising Hamiltonian has the potential to transform our ability to understand and …",
+      "is_published": true,
+      "impact_factor": null
+    },
+    {
+      "id": "10.1103/PhysRevX.10.031045",
+      "title": "Rethinking Mean-Field Glassy Dynamics and Its Relation with the Energy Landscape: The Surprising Case of the Spherical Mixed-Spin Model",
+      "authors": [
+        {
+          "name": "Giampaolo Folena"
+        },
+        {
+          "name": "Silvio Franz"
+        },
+        {
+          "name": "Federico Ricci-Tersenghi"
+        }
+      ],
+      "journal": "Physical Review X",
+      "year": null,
+      "citation_count": 91,
+      "url": "https://doi.org/10.1103/physrevx.10.031045",
+      "abstract": "The spherical p-spin model is a fundamental model in statistical mechanics of a disordered system with a random first-order transition. The dynamics of this model is interesting both for …",
+      "is_published": true,
+      "impact_factor": null
+    },
+    {
+      "id": "10.21468/scipostphys.15.3.109",
+      "title": "On weak ergodicity breaking in mean-field spin glasses",
+      "authors": [
+        {
+          "name": "Giampaolo Folena"
+        },
+        {
+          "name": "Francesco Zamponi"
+        }
+      ],
+      "journal": "SciPost Physics",
+      "year": null,
+      "citation_count": 21,
+      "url": "https://doi.org/10.21468/scipostphys.15.3.109",
+      "abstract": "The weak ergodicity breaking hypothesis postulates that out-of-equilibrium glassy systems lose memory of their initial state despite being unable to reach an equilibrium stationary …",
+      "is_published": true,
+      "impact_factor": null
+    },
+    {
+      "id": "10.1088/1751-8121/ac7f06",
+      "title": "Gradient descent dynamics and the jamming transition in infinite dimensions",
+      "authors": [
+        {
+          "name": "Alessandro Manacorda"
+        },
+        {
+          "name": "Francesco Zamponi"
+        }
+      ],
+      "journal": "Journal of Physics A: Mathematical and Theoretical",
+      "year": 2022,
+      "citation_count": 25,
+      "url": "https://doi.org/10.1088/1751-8121/ac7f06",
+      "abstract": "Gradient descent dynamics in complex energy landscapes, ie featuring multiple minima, finds application in many different problems, from soft matter to machine learning. Here, we …",
+      "is_published": true,
+      "impact_factor": null
+    },
+    {
+      "id": "10.1103/z64g-nqs6",
+      "title": "Numerical renormalization of glassy dynamics",
+      "authors": [
+        {
+          "name": "Johannes Lang"
+        },
+        {
+          "name": "Subir Sachdev"
+        },
+        {
+          "name": "Sebastian Diehl"
+        }
+      ],
+      "journal": "Physical Review Letters",
+      "year": null,
+      "citation_count": 3,
+      "url": "https://doi.org/10.1103/z64g-nqs6",
+      "abstract": "The quench dynamics of glassy systems are challenging. Due to aging, the system never reaches a stationary state but instead evolves on emergent scales that grow with its age …",
+      "is_published": true,
+      "impact_factor": null
+    },
+    {
+      "id": "10.1088/1742-5468/abe29f",
+      "title": "Gradient descent dynamics in the mixed p-spin spherical model: finite-size simulations and comparison with mean-field integration",
+      "authors": [
+        {
+          "name": "Giampaolo Folena"
+        },
+        {
+          "name": "Silvio Franz"
+        },
+        {
+          "name": "Federico Ricci-Tersenghi"
+        }
+      ],
+      "journal": "Journal of Statistical Mechanics: Theory and Experiment",
+      "year": 2021,
+      "citation_count": 29,
+      "url": "https://doi.org/10.1088/1742-5468/abe29f",
+      "abstract": "We perform numerical simulations of a long-range spherical spin glass with two and three body interaction terms. We study the gradient descent dynamics and the inherent structures …",
+      "is_published": true,
+      "impact_factor": null
+    },
+    {
+      "id": "10.1103/PhysRevE.108.054102",
+      "title": "Jamming, relaxation, and memory in a minimally structured glass former",
+      "authors": [
+        {
+          "name": "Patrick Charbonneau"
+        },
+        {
+          "name": "Peter K. Morse"
+        }
+      ],
+      "journal": "Physical Review E",
+      "year": null,
+      "citation_count": 11,
+      "url": "https://doi.org/10.1103/physreve.108.054102",
+      "abstract": "Structural glasses form through various out-of-equilibrium processes, including temperature quenches, rapid compression (crunches), and shear. Although each of these processes …",
+      "is_published": true,
+      "impact_factor": null
+    }
+  ]
+}

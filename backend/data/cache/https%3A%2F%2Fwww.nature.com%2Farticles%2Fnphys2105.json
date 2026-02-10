@@ -1,0 +1,285 @@
+{
+  "cited_url": "/scholar?cites=9329455640536976582&as_sdt=5,26&sciodt=0,26&hl=zh-CN",
+  "citations": [
+    {
+      "id": "10.1063/1.5120412",
+      "title": "Coupled oscillators for computing: A review and perspective",
+      "authors": [
+        {
+          "name": "Gyorgy Csaba"
+        },
+        {
+          "name": "Wolfgang Porod"
+        }
+      ],
+      "journal": "Applied Physics Reviews",
+      "year": 2020,
+      "citation_count": 311,
+      "url": "https://doi.org/10.1063/1.5120412",
+      "abstract": "Coupled oscillators are highly complex dynamical systems, and it is an intriguing concept to use this oscillator dynamics for computation. The idea is not new, but is currently the subject …",
+      "is_published": true,
+      "impact_factor": null
+    },
+    {
+      "id": "10.1364/aop.475823",
+      "title": "Coherent SAT solvers: a tutorial",
+      "authors": [
+        {
+          "name": "Sam Reifenstein"
+        },
+        {
+          "name": "Timothee Leleu"
+        },
+        {
+          "name": "Timothy McKenna"
+        },
+        {
+          "name": "Marc Jankowski"
+        },
+        {
+          "name": "Myoung-Gyun Suh"
+        },
+        {
+          "name": "Edwin Ng"
+        },
+        {
+          "name": "Farad Khoyratee"
+        },
+        {
+          "name": "Zoltan Toroczkai"
+        },
+        {
+          "name": "Yoshihisa Yamamoto"
+        }
+      ],
+      "journal": "Advances in Optics and Photonics",
+      "year": 2023,
+      "citation_count": 22,
+      "url": "https://doi.org/10.1364/aop.475823",
+      "abstract": "The coherent Ising machine (CIM) is designed to solve the NP-hard Ising problem quickly and energy efficiently. Boolean satisfiability (SAT) and maximum satisfiability (Max-SAT) are …",
+      "is_published": true,
+      "impact_factor": null
+    },
+    {
+      "id": "10.1103/PhysRevLett.131.063801",
+      "title": "Low-rank combinatorial optimization and statistical learning by spatial photonic Ising machine",
+      "authors": [
+        {
+          "name": "Hiroshi Yamashita"
+        },
+        {
+          "name": "Ken-ichi Okubo"
+        },
+        {
+          "name": "Suguru Shimomura"
+        },
+        {
+          "name": "Yusuke Ogura"
+        },
+        {
+          "name": "Jun Tanida"
+        },
+        {
+          "name": "Hideyuki Suzuki"
+        }
+      ],
+      "journal": "Physical Review Letters",
+      "year": null,
+      "citation_count": 47,
+      "url": "https://doi.org/10.1103/physrevlett.131.063801",
+      "abstract": "The spatial photonic Ising machine (SPIM)[D. Pierangeli, Large-Scale Photonic Ising Machine by Spatial Light Modulation, Phys. Rev. Lett. 122, 213902 (2019). PRLTAO 0031 …",
+      "is_published": true,
+      "impact_factor": null
+    },
+    {
+      "id": "10.1038/s42005-021-00768-0",
+      "title": "Scaling advantage of chaotic amplitude control for high-performance combinatorial optimization",
+      "authors": [
+        {
+          "name": "Timothée Leleu"
+        },
+        {
+          "name": "Farad Khoyratee"
+        },
+        {
+          "name": "Timothée Levi"
+        },
+        {
+          "name": "Ryan Hamerly"
+        },
+        {
+          "name": "Takashi Kohno"
+        },
+        {
+          "name": "Kazuyuki Aihara"
+        }
+      ],
+      "journal": "Communications Physics",
+      "year": null,
+      "citation_count": 70,
+      "url": "https://doi.org/10.1038/s42005-021-00768-0",
+      "abstract": "The development of physical simulators, called Ising machines, that sample from low energy states of the Ising Hamiltonian has the potential to transform our ability to understand and …",
+      "is_published": true,
+      "impact_factor": null
+    },
+    {
+      "id": "10.1038/s41467-023-36363-w",
+      "title": "Searching for spin glass ground states through deep reinforcement learning",
+      "authors": [
+        {
+          "name": "Changjun Fan"
+        },
+        {
+          "name": "Mutian Shen"
+        },
+        {
+          "name": "Zohar Nussinov"
+        },
+        {
+          "name": "Zhong Liu"
+        },
+        {
+          "name": "Yizhou Sun"
+        },
+        {
+          "name": "Yang-Yu Liu"
+        }
+      ],
+      "journal": "Nature Communications",
+      "year": null,
+      "citation_count": 65,
+      "url": "https://doi.org/10.1038/s41467-023-36363-w",
+      "abstract": "Spin glasses are disordered magnets with random interactions that are, generally, in conflict with each other. Finding the ground states of spin glasses is not only essential for …",
+      "is_published": true,
+      "impact_factor": null
+    },
+    {
+      "id": "10.1038/s41467-020-18445-1",
+      "title": "Using synchronized oscillators to compute the maximum independent set",
+      "authors": [
+        {
+          "name": "Antik Mallick"
+        },
+        {
+          "name": "Mohammad Khairul Bashar"
+        },
+        {
+          "name": "Daniel S. Truesdell"
+        },
+        {
+          "name": "Benton H. Calhoun"
+        },
+        {
+          "name": "Siddharth Joshi"
+        },
+        {
+          "name": "Nikhil Shukla"
+        }
+      ],
+      "journal": "Nature Communications",
+      "year": null,
+      "citation_count": 79,
+      "url": "https://doi.org/10.1038/s41467-020-18445-1",
+      "abstract": "Not all computing problems are created equal. The inherent complexity of processing certain classes of problems using digital computers has inspired the exploration of alternate …",
+      "is_published": true,
+      "impact_factor": null
+    },
+    {
+      "id": "10.1038/srep01610",
+      "title": "Chaotic boltzmann machines",
+      "authors": [
+        {
+          "name": "Hideyuki Suzuki"
+        },
+        {
+          "name": "Jun-ichi Imura"
+        },
+        {
+          "name": "Yoshihiko Horio"
+        },
+        {
+          "name": "Kazuyuki Aihara"
+        }
+      ],
+      "journal": "Scientific Reports",
+      "year": null,
+      "citation_count": 60,
+      "url": "https://doi.org/10.1038/srep01610",
+      "abstract": "The chaotic Boltzmann machine proposed in this paper is a chaotic pseudo-billiard system that works as a Boltzmann machine. Chaotic Boltzmann machines are shown numerically to …",
+      "is_published": true,
+      "impact_factor": null
+    },
+    {
+      "id": "10.1016/j.cpc.2020.107469",
+      "title": "Accelerating a continuous-time analog SAT solver using GPUs",
+      "authors": [
+        {
+          "name": "Ferenc Molnár"
+        },
+        {
+          "name": "Shubha R. Kharel"
+        },
+        {
+          "name": "Xiaobo Sharon Hu"
+        },
+        {
+          "name": "Zoltán Toroczkai"
+        }
+      ],
+      "journal": "Computer Physics Communications",
+      "year": 2020,
+      "citation_count": 23,
+      "url": "https://doi.org/10.1016/j.cpc.2020.107469",
+      "abstract": "Recently, a continuous-time, deterministic analog solver based on ordinary differential equations (CTDS) was introduced, to solve Boolean satisfiability (SAT), a family of discrete …",
+      "is_published": true,
+      "impact_factor": null
+    },
+    {
+      "id": "10.1088/2634-4386/ae0eab",
+      "title": "Lagrange Oscillatory Neural Networks for Constraint Satisfaction and Optimization",
+      "authors": [
+        {
+          "name": "Corentin Delacour"
+        },
+        {
+          "name": "Bram Haverkort"
+        },
+        {
+          "name": "Filip Sabo"
+        },
+        {
+          "name": "Nadine Azemard"
+        },
+        {
+          "name": "Aida Todri-Sanial"
+        }
+      ],
+      "journal": "Neuromorphic Computing and Engineering",
+      "year": 2025,
+      "citation_count": 3,
+      "url": "https://doi.org/10.1088/2634-4386/ae0eab",
+      "abstract": "Physics-inspired computing paradigms are receiving renewed attention to enhance efficiency in compute-intensive tasks such as artificial intelligence and optimization. Similar …",
+      "is_published": true,
+      "impact_factor": null
+    },
+    {
+      "id": "10.1109/hpcsim.2009.5194889",
+      "title": "Combining cubic dynamical solvers with make/break heuristics to solve sat",
+      "authors": [
+        {
+          "name": "Yanik Ngoko"
+        },
+        {
+          "name": "Denis Trystram"
+        }
+      ],
+      "journal": "2009 International Conference on High Performance Computing &amp; Simulation",
+      "year": 2009,
+      "citation_count": 10,
+      "url": "https://doi.org/10.1109/hpcsim.2009.5194889",
+      "abstract": "Dynamical solvers for combinatorial optimization are usually based on 2superscript {nd} degree polynomial interactions, such as the Ising model. These exhibit high success for …",
+      "is_published": true,
+      "impact_factor": null
+    }
+  ]
+}

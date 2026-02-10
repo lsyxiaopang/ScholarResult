@@ -1,0 +1,693 @@
+{
+  "cited_url": "/scholar?cites=2438015376146109808&as_sdt=5,26&sciodt=0,26&hl=zh-CN",
+  "citations": [
+    {
+      "id": "10.1016/j.physrep.2024.03.002",
+      "title": "A review on quantum approximate optimization algorithm and its variants",
+      "authors": [
+        {
+          "name": "Kostas Blekos"
+        },
+        {
+          "name": "Dean Brand"
+        },
+        {
+          "name": "Andrea Ceschini"
+        },
+        {
+          "name": "Chiao-Hui Chou"
+        },
+        {
+          "name": "Rui-Hao Li"
+        },
+        {
+          "name": "Komal Pandya"
+        },
+        {
+          "name": "Alessandro Summer"
+        }
+      ],
+      "journal": "Physics Reports",
+      "year": 2024,
+      "citation_count": 576,
+      "url": "https://doi.org/10.1016/j.physrep.2024.03.002",
+      "abstract": "Abstract The Quantum Approximate Optimization Algorithm (QAOA) is a highly promising variational quantum algorithm that aims to solve combinatorial optimization problems that …",
+      "is_published": true,
+      "impact_factor": null
+    },
+    {
+      "id": "10.1038/s42254-023-00645-5",
+      "title": "The physics of optical computing",
+      "authors": [
+        {
+          "name": "Peter L. McMahon"
+        }
+      ],
+      "journal": "Nature Reviews Physics",
+      "year": null,
+      "citation_count": 415,
+      "url": "https://doi.org/10.1038/s42254-023-00645-5",
+      "abstract": "There has been a resurgence of interest in optical computing since the early 2010s, both in academia and in industry, with much of the excitement centred around special-purpose …",
+      "is_published": true,
+      "impact_factor": null
+    },
+    {
+      "id": "10.1038/s42254-024-00770-9",
+      "title": "Challenges and opportunities in quantum optimization",
+      "authors": [
+        {
+          "name": "Amira Abbas"
+        },
+        {
+          "name": "Andris Ambainis"
+        },
+        {
+          "name": "Brandon Augustino"
+        },
+        {
+          "name": "Andreas Bärtschi"
+        },
+        {
+          "name": "Harry Buhrman"
+        },
+        {
+          "name": "Carleton Coffrin"
+        },
+        {
+          "name": "Giorgio Cortiana"
+        },
+        {
+          "name": "Vedran Dunjko"
+        },
+        {
+          "name": "Daniel J. Egger"
+        },
+        {
+          "name": "Bruce G. Elmegreen"
+        },
+        {
+          "name": "Nicola Franco"
+        },
+        {
+          "name": "Filippo Fratini"
+        },
+        {
+          "name": "Bryce Fuller"
+        },
+        {
+          "name": "Julien Gacon"
+        },
+        {
+          "name": "Constantin Gonciulea"
+        },
+        {
+          "name": "Sander Gribling"
+        },
+        {
+          "name": "Swati Gupta"
+        },
+        {
+          "name": "Stuart Hadfield"
+        },
+        {
+          "name": "Raoul Heese"
+        },
+        {
+          "name": "Gerhard Kircher"
+        },
+        {
+          "name": "Thomas Kleinert"
+        },
+        {
+          "name": "Thorsten Koch"
+        },
+        {
+          "name": "Georgios Korpas"
+        },
+        {
+          "name": "Steve Lenk"
+        },
+        {
+          "name": "Jakub Marecek"
+        },
+        {
+          "name": "Vanio Markov"
+        },
+        {
+          "name": "Guglielmo Mazzola"
+        },
+        {
+          "name": "Stefano Mensa"
+        },
+        {
+          "name": "Naeimeh Mohseni"
+        },
+        {
+          "name": "Giacomo Nannicini"
+        },
+        {
+          "name": "Corey O’Meara"
+        },
+        {
+          "name": "Elena Peña Tapia"
+        },
+        {
+          "name": "Sebastian Pokutta"
+        },
+        {
+          "name": "Manuel Proissl"
+        },
+        {
+          "name": "Patrick Rebentrost"
+        },
+        {
+          "name": "Emre Sahin"
+        },
+        {
+          "name": "Benjamin C. B. Symons"
+        },
+        {
+          "name": "Sabine Tornow"
+        },
+        {
+          "name": "Víctor Valls"
+        },
+        {
+          "name": "Stefan Woerner"
+        },
+        {
+          "name": "Mira L. Wolf-Bauwens"
+        },
+        {
+          "name": "Jon Yard"
+        },
+        {
+          "name": "Sheir Yarkoni"
+        },
+        {
+          "name": "Dirk Zechiel"
+        },
+        {
+          "name": "Sergiy Zhuk"
+        },
+        {
+          "name": "Christa Zoufal"
+        }
+      ],
+      "journal": "Nature Reviews Physics",
+      "year": null,
+      "citation_count": 278,
+      "url": "https://doi.org/10.1038/s42254-024-00770-9",
+      "abstract": "Quantum computers have demonstrable ability to solve problems at a scale beyond brute-force classical simulation. Interest in quantum algorithms has developed in many areas …",
+      "is_published": true,
+      "impact_factor": null
+    },
+    {
+      "id": "10.1038/s41586-025-09384-2",
+      "title": "Training of physical neural networks",
+      "authors": [
+        {
+          "name": "Ali Momeni"
+        },
+        {
+          "name": "Babak Rahmani"
+        },
+        {
+          "name": "Benjamin Scellier"
+        },
+        {
+          "name": "Logan G. Wright"
+        },
+        {
+          "name": "Peter L. McMahon"
+        },
+        {
+          "name": "Clara C. Wanjura"
+        },
+        {
+          "name": "Yuhang Li"
+        },
+        {
+          "name": "Anas Skalli"
+        },
+        {
+          "name": "Natalia G. Berloff"
+        },
+        {
+          "name": "Tatsuhiro Onodera"
+        },
+        {
+          "name": "Ilker Oguz"
+        },
+        {
+          "name": "Francesco Morichetti"
+        },
+        {
+          "name": "Philipp del Hougne"
+        },
+        {
+          "name": "Manuel Le Gallo"
+        },
+        {
+          "name": "Abu Sebastian"
+        },
+        {
+          "name": "Azalia Mirhoseini"
+        },
+        {
+          "name": "Cheng Zhang"
+        },
+        {
+          "name": "Danijela Marković"
+        },
+        {
+          "name": "Daniel Brunner"
+        },
+        {
+          "name": "Christophe Moser"
+        },
+        {
+          "name": "Sylvain Gigan"
+        },
+        {
+          "name": "Florian Marquardt"
+        },
+        {
+          "name": "Aydogan Ozcan"
+        },
+        {
+          "name": "Julie Grollier"
+        },
+        {
+          "name": "Andrea J. Liu"
+        },
+        {
+          "name": "Demetri Psaltis"
+        },
+        {
+          "name": "Andrea Alù"
+        },
+        {
+          "name": "Romain Fleury"
+        }
+      ],
+      "journal": "Nature",
+      "year": 2025,
+      "citation_count": 86,
+      "url": "https://doi.org/10.1038/s41586-025-09384-2",
+      "abstract": "Physical neural networks (PNNs) are a class of neural-like networks that make use of analogue physical systems to perform computations. Although at present confined to small …",
+      "is_published": true,
+      "impact_factor": null
+    },
+    {
+      "id": "10.2172/2229681",
+      "title": "Quantum optimization: Potential, challenges, and the path forward",
+      "authors": [
+        {
+          "name": "Amira Abbas"
+        },
+        {
+          "name": "Andris Ambainis"
+        },
+        {
+          "name": "Brandon Augustino"
+        },
+        {
+          "name": "Andreas Baertschi"
+        },
+        {
+          "name": "Harry Buhrman"
+        },
+        {
+          "name": "Carleton Coffrin"
+        },
+        {
+          "name": "Giorgio Cortiana"
+        },
+        {
+          "name": "Vedran Dunjko"
+        },
+        {
+          "name": "Daniel Egger"
+        },
+        {
+          "name": "Bruce Elmegreen"
+        },
+        {
+          "name": "Nicola Franco"
+        },
+        {
+          "name": "Filippo Fratini"
+        },
+        {
+          "name": "Bryce Fuller"
+        },
+        {
+          "name": "Julien Gacon"
+        },
+        {
+          "name": "Constantin Gonciulea"
+        },
+        {
+          "name": "Sander Gribling"
+        },
+        {
+          "name": "Swati Gupta"
+        },
+        {
+          "name": "Stuart Hadfield"
+        },
+        {
+          "name": "Raoul Heese"
+        },
+        {
+          "name": "Gerhard Kircher"
+        },
+        {
+          "name": "Thomas Kleinert"
+        },
+        {
+          "name": "Thorsten Koch"
+        },
+        {
+          "name": "Georgios Korpas"
+        },
+        {
+          "name": "Steve Lenk"
+        },
+        {
+          "name": "Jakub Marecek"
+        },
+        {
+          "name": "Vanio Markov"
+        },
+        {
+          "name": "Guglielmo Mazzola"
+        },
+        {
+          "name": "Stefano Mensa"
+        },
+        {
+          "name": "Naeimeh Mohseni"
+        },
+        {
+          "name": "Giacomo Nannicini"
+        },
+        {
+          "name": "Corey O'Meara"
+        },
+        {
+          "name": "Elena Peña Tapia"
+        },
+        {
+          "name": "Sebastian Pokutta"
+        },
+        {
+          "name": "Manuel Proissl"
+        },
+        {
+          "name": "Patrick Rebentrost"
+        },
+        {
+          "name": "Emre Sahin"
+        },
+        {
+          "name": "Benjamin Symons"
+        },
+        {
+          "name": "Sabine Tornow"
+        },
+        {
+          "name": "Víctor Valls"
+        },
+        {
+          "name": "Stefan Woerner"
+        },
+        {
+          "name": "Mira Wolf-Bauwens"
+        },
+        {
+          "name": "Jon Yard"
+        },
+        {
+          "name": "Sheir Yarkoni"
+        },
+        {
+          "name": "Dirk Zechiel"
+        },
+        {
+          "name": "Sergiy Zhuk"
+        },
+        {
+          "name": "Christa Zoufal"
+        }
+      ],
+      "journal": null,
+      "year": 2023,
+      "citation_count": 136,
+      "url": "https://doi.org/10.2172/2229681",
+      "abstract": "Recent advances in quantum computers are demonstrating the ability to solve problems at a scale beyond brute force classical simulation. As such, a widespread interest in quantum …",
+      "is_published": true,
+      "impact_factor": null
+    },
+    {
+      "id": "10.1098/rsta.2021.0417",
+      "title": "Quantum annealing: An overview",
+      "authors": [
+        {
+          "name": "Atanu Rajak"
+        },
+        {
+          "name": "Sei Suzuki"
+        },
+        {
+          "name": "Amit Dutta"
+        },
+        {
+          "name": "Bikas K. Chakrabarti"
+        }
+      ],
+      "journal": "Philosophical Transactions of the Royal Society A: Mathematical, Physical and Engineering Sciences",
+      "year": 2023,
+      "citation_count": 239,
+      "url": "https://doi.org/10.1098/rsta.2021.0417",
+      "abstract": "In this review, after providing the basic physical concept behind quantum annealing (or adiabatic quantum computation), we present an overview of some recent theoretical as well …",
+      "is_published": true,
+      "impact_factor": null
+    },
+    {
+      "id": "10.1038/s41928-024-01228-7",
+      "title": "A scalable universal Ising machine based on interaction-centric storage and compute-in-memory",
+      "authors": [
+        {
+          "name": "Wenshuo Yue"
+        },
+        {
+          "name": "Teng Zhang"
+        },
+        {
+          "name": "Zhaokun Jing"
+        },
+        {
+          "name": "Kai Wu"
+        },
+        {
+          "name": "Yuxiang Yang"
+        },
+        {
+          "name": "Zhen Yang"
+        },
+        {
+          "name": "Yongqin Wu"
+        },
+        {
+          "name": "Weihai Bu"
+        },
+        {
+          "name": "Kai Zheng"
+        },
+        {
+          "name": "Jin Kang"
+        },
+        {
+          "name": "Yibo Lin"
+        },
+        {
+          "name": "Yaoyu Tao"
+        },
+        {
+          "name": "Bonan Yan"
+        },
+        {
+          "name": "Ru Huang"
+        },
+        {
+          "name": "Yuchao Yang"
+        }
+      ],
+      "journal": "Nature Electronics",
+      "year": null,
+      "citation_count": 34,
+      "url": "https://doi.org/10.1038/s41928-024-01228-7",
+      "abstract": "Ising machines are annealing processors that can solve combinatorial optimization problems via the physical evolution of the corresponding Ising graphs. Such machines are …",
+      "is_published": true,
+      "impact_factor": null
+    },
+    {
+      "id": "10.1038/s41467-024-47642-5",
+      "title": "A CMOS-compatible oscillation-based VO2Ising machine solver",
+      "authors": [
+        {
+          "name": "Olivier Maher"
+        },
+        {
+          "name": "Manuel Jiménez"
+        },
+        {
+          "name": "Corentin Delacour"
+        },
+        {
+          "name": "Nele Harnack"
+        },
+        {
+          "name": "Juan Núñez"
+        },
+        {
+          "name": "María J. Avedillo"
+        },
+        {
+          "name": "Bernabé Linares-Barranco"
+        },
+        {
+          "name": "Aida Todri-Sanial"
+        },
+        {
+          "name": "Giacomo Indiveri"
+        },
+        {
+          "name": "Siegfried Karg"
+        }
+      ],
+      "journal": "Nature Communications",
+      "year": null,
+      "citation_count": 65,
+      "url": "https://doi.org/10.1038/s41467-024-47642-5",
+      "abstract": "Phase-encoded oscillating neural networks offer compelling advantages over metal-oxide-semiconductor-based technology for tackling complex optimization problems, with promising …",
+      "is_published": true,
+      "impact_factor": null
+    },
+    {
+      "id": "10.1038/s41928-023-01021-y",
+      "title": "An Ising solver chip based on coupled ring oscillators with a 48-node all-to-all connected array architecture",
+      "authors": [
+        {
+          "name": "Hao Lo"
+        },
+        {
+          "name": "William Moy"
+        },
+        {
+          "name": "Hanzhao Yu"
+        },
+        {
+          "name": "Sachin Sapatnekar"
+        },
+        {
+          "name": "Chris H. Kim"
+        }
+      ],
+      "journal": "Nature Electronics",
+      "year": null,
+      "citation_count": 104,
+      "url": "https://doi.org/10.1038/s41928-023-01021-y",
+      "abstract": "Quantum-inspired computing systems can be used to efficiently solve combinatorial optimization problems. In developing such systems, a key challenge is the creation of large …",
+      "is_published": true,
+      "impact_factor": null
+    },
+    {
+      "id": "10.1038/s41586-025-09430-z",
+      "title": "Analog optical computer for AI inference and combinatorial optimization",
+      "authors": [
+        {
+          "name": "Kirill P. Kalinin"
+        },
+        {
+          "name": "Jannes Gladrow"
+        },
+        {
+          "name": "Jiaqi Chu"
+        },
+        {
+          "name": "James H. Clegg"
+        },
+        {
+          "name": "Daniel Cletheroe"
+        },
+        {
+          "name": "Douglas J. Kelly"
+        },
+        {
+          "name": "Babak Rahmani"
+        },
+        {
+          "name": "Grace Brennan"
+        },
+        {
+          "name": "Burcu Canakci"
+        },
+        {
+          "name": "Fabian Falck"
+        },
+        {
+          "name": "Michael Hansen"
+        },
+        {
+          "name": "Jim Kleewein"
+        },
+        {
+          "name": "Heiner Kremer"
+        },
+        {
+          "name": "Greg O’Shea"
+        },
+        {
+          "name": "Lucinda Pickup"
+        },
+        {
+          "name": "Saravan Rajmohan"
+        },
+        {
+          "name": "Ant Rowstron"
+        },
+        {
+          "name": "Victor Ruhle"
+        },
+        {
+          "name": "Lee Braine"
+        },
+        {
+          "name": "Shrirang Khedekar"
+        },
+        {
+          "name": "Natalia G. Berloff"
+        },
+        {
+          "name": "Christos Gkantsidis"
+        },
+        {
+          "name": "Francesca Parmigiani"
+        },
+        {
+          "name": "Hitesh Ballani"
+        }
+      ],
+      "journal": "Nature",
+      "year": 2025,
+      "citation_count": 23,
+      "url": "https://doi.org/10.1038/s41586-025-09430-z",
+      "abstract": "Artificial intelligence (AI) and combinatorial optimization drive applications across science and industry, but their increasing energy demands challenge the sustainability of digital …",
+      "is_published": true,
+      "impact_factor": null
+    }
+  ]
+}

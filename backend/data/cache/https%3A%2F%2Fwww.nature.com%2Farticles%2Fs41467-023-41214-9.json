@@ -1,0 +1,342 @@
+{
+  "cited_url": "/scholar?cites=16941639266864856230&as_sdt=5,26&sciodt=0,26&hl=zh-CN",
+  "citations": [
+    {
+      "id": "10.1109/jxcdc.2023.3256981",
+      "title": "A full-stack view of probabilistic computing with p-bits: Devices, architectures, and algorithms",
+      "authors": [
+        {
+          "name": "Shuvro Chowdhury"
+        },
+        {
+          "name": "Andrea Grimaldi"
+        },
+        {
+          "name": "Navid Anjum Aadit"
+        },
+        {
+          "name": "Shaila Niazi"
+        },
+        {
+          "name": "Masoud Mohseni"
+        },
+        {
+          "name": "Shun Kanai"
+        },
+        {
+          "name": "Hideo Ohno"
+        },
+        {
+          "name": "Shunsuke Fukami"
+        },
+        {
+          "name": "Luke Theogarajan"
+        },
+        {
+          "name": "Giovanni Finocchio"
+        },
+        {
+          "name": "Supriyo Datta"
+        },
+        {
+          "name": "Kerem Y. Camsari"
+        }
+      ],
+      "journal": "IEEE Journal on Exploratory Solid-State Computational Devices and Circuits",
+      "year": 2023,
+      "citation_count": 139,
+      "url": "https://doi.org/10.1109/jxcdc.2023.3256981",
+      "abstract": "The transistor celebrated its 75th birthday in 2022. The continued scaling of the transistor defined by Moore's law continues, albeit at a slower pace. Meanwhile, computing demands …",
+      "is_published": true,
+      "impact_factor": null
+    },
+    {
+      "id": "10.1063/5.0216656",
+      "title": "Photonic Ising machines for combinatorial optimization problems",
+      "authors": [
+        {
+          "name": "Yuan Gao"
+        },
+        {
+          "name": "Guanyu Chen"
+        },
+        {
+          "name": "Luo Qi"
+        },
+        {
+          "name": "Wujie Fu"
+        },
+        {
+          "name": "Zifeng Yuan"
+        },
+        {
+          "name": "Aaron J. Danner"
+        }
+      ],
+      "journal": "Applied Physics Reviews",
+      "year": 2024,
+      "citation_count": 24,
+      "url": "https://doi.org/10.1063/5.0216656",
+      "abstract": "The demand for efficient solvers of complicated combinatorial optimization problems, especially those classified as NP-complete or NP-hard, has recently led to increased …",
+      "is_published": true,
+      "impact_factor": null
+    },
+    {
+      "id": "10.1038/s44335-024-00015-z",
+      "title": "Computing with oscillators from theoretical underpinnings to applications and demonstrators",
+      "authors": [
+        {
+          "name": "Aida Todri-Sanial"
+        },
+        {
+          "name": "Corentin Delacour"
+        },
+        {
+          "name": "Madeleine Abernot"
+        },
+        {
+          "name": "Filip Sabo"
+        }
+      ],
+      "journal": "npj Unconventional Computing",
+      "year": null,
+      "citation_count": 33,
+      "url": "https://doi.org/10.1038/s44335-024-00015-z",
+      "abstract": "Networks of coupled oscillators have far-reaching implications across various fields, providing insights into a plethora of dynamics. This review offers an in-depth overview of …",
+      "is_published": true,
+      "impact_factor": null
+    },
+    {
+      "id": "10.1038/s41928-024-01182-4",
+      "title": "Training deep Boltzmann networks with sparse Ising machines",
+      "authors": [
+        {
+          "name": "Shaila Niazi"
+        },
+        {
+          "name": "Shuvro Chowdhury"
+        },
+        {
+          "name": "Navid Anjum Aadit"
+        },
+        {
+          "name": "Masoud Mohseni"
+        },
+        {
+          "name": "Yao Qin"
+        },
+        {
+          "name": "Kerem Y. Camsari"
+        }
+      ],
+      "journal": "Nature Electronics",
+      "year": null,
+      "citation_count": 68,
+      "url": "https://doi.org/10.1038/s41928-024-01182-4",
+      "abstract": "The increasing use of domain-specific computing hardware and architectures has led to an increasing demand for unconventional computing approaches. One such approach is the …",
+      "is_published": true,
+      "impact_factor": null
+    },
+    {
+      "id": "10.1038/s41467-024-52488-y",
+      "title": "Computing high-degree polynomial gradients in memory",
+      "authors": [
+        {
+          "name": "Tinish Bhattacharya"
+        },
+        {
+          "name": "George H. Hutchinson"
+        },
+        {
+          "name": "Giacomo Pedretti"
+        },
+        {
+          "name": "Xia Sheng"
+        },
+        {
+          "name": "Jim Ignowski"
+        },
+        {
+          "name": "Thomas Van Vaerenbergh"
+        },
+        {
+          "name": "Ray Beausoleil"
+        },
+        {
+          "name": "John Paul Strachan"
+        },
+        {
+          "name": "Dmitri B. Strukov"
+        }
+      ],
+      "journal": "Nature Communications",
+      "year": null,
+      "citation_count": 25,
+      "url": "https://doi.org/10.1038/s41467-024-52488-y",
+      "abstract": "Specialized function gradient computing hardware could greatly improve the performance of state-of-the-art optimization algorithms. Prior work on such hardware, performed in the …",
+      "is_published": true,
+      "impact_factor": null
+    },
+    {
+      "id": "10.1038/s41467-024-53270-w",
+      "title": "All-to-all reconfigurability with sparse and higher-order Ising machines",
+      "authors": [
+        {
+          "name": "Srijan Nikhar"
+        },
+        {
+          "name": "Sidharth Kannan"
+        },
+        {
+          "name": "Navid Anjum Aadit"
+        },
+        {
+          "name": "Shuvro Chowdhury"
+        },
+        {
+          "name": "Kerem Y. Camsari"
+        }
+      ],
+      "journal": "Nature Communications",
+      "year": null,
+      "citation_count": 40,
+      "url": "https://doi.org/10.1038/s41467-024-53270-w",
+      "abstract": "Abstract Domain-specific hardware to solve computationally hard optimization problems has generated tremendous excitement. Here, we evaluate probabilistic bit (p-bit) based Ising …",
+      "is_published": true,
+      "impact_factor": null
+    },
+    {
+      "id": "10.1038/s41598-023-49966-6",
+      "title": "Augmenting an electronic Ising machine to effectively solve boolean satisfiability",
+      "authors": [
+        {
+          "name": "Anshujit Sharma"
+        },
+        {
+          "name": "Matthew Burns"
+        },
+        {
+          "name": "Andrew Hahn"
+        },
+        {
+          "name": "Michael Huang"
+        }
+      ],
+      "journal": "Scientific Reports",
+      "year": null,
+      "citation_count": 32,
+      "url": "https://doi.org/10.1038/s41598-023-49966-6",
+      "abstract": "With the slowdown of improvement in conventional von Neumann systems, increasing attention is paid to novel paradigms such as Ising machines. They have very different …",
+      "is_published": true,
+      "impact_factor": null
+    },
+    {
+      "id": "10.1038/s41467-025-67309-z",
+      "title": "A hardware demonstration of a universal programmable RRAM-based probabilistic computer for molecular docking",
+      "authors": [
+        {
+          "name": "Yihan He"
+        },
+        {
+          "name": "Ming-Chun Hong"
+        },
+        {
+          "name": "Qiming Ding"
+        },
+        {
+          "name": "Chih-Sheng Lin"
+        },
+        {
+          "name": "Chih-Ming Lai"
+        },
+        {
+          "name": "Chao Fang"
+        },
+        {
+          "name": "Xiao Gong"
+        },
+        {
+          "name": "Tuo-Hung Hou"
+        },
+        {
+          "name": "Gengchiau Liang"
+        }
+      ],
+      "journal": "Nature Communications",
+      "year": null,
+      "citation_count": 2,
+      "url": "https://doi.org/10.1038/s41467-025-67309-z",
+      "abstract": "Molecular docking is a critical computational strategy in drug discovery, but the diversity of biomolecular structures and flexible binding conformations create an enormous search …",
+      "is_published": true,
+      "impact_factor": null
+    },
+    {
+      "id": "10.1103/PhysRevApplied.20.024005",
+      "title": "Evaluating spintronics-compatible implementations of Ising machines",
+      "authors": [
+        {
+          "name": "Andrea Grimaldi"
+        },
+        {
+          "name": "Luciano Mazza"
+        },
+        {
+          "name": "Eleonora Raimondo"
+        },
+        {
+          "name": "Pietro Tullo"
+        },
+        {
+          "name": "Davi Rodrigues"
+        },
+        {
+          "name": "Kerem Y. Camsari"
+        },
+        {
+          "name": "Vincenza Crupi"
+        },
+        {
+          "name": "Mario Carpentieri"
+        },
+        {
+          "name": "Vito Puliafito"
+        },
+        {
+          "name": "Giovanni Finocchio"
+        }
+      ],
+      "journal": "Physical Review Applied",
+      "year": null,
+      "citation_count": 34,
+      "url": "https://doi.org/10.1103/physrevapplied.20.024005",
+      "abstract": "The commercial and industrial demand for the solution of hard combinatorial optimization problems pushes forward the development of efficient solvers. One of them is the Ising …",
+      "is_published": true,
+      "impact_factor": null
+    },
+    {
+      "id": "10.1038/s41467-025-61475-w",
+      "title": "Explosive neural networks via higher-order interactions in curved statistical manifolds",
+      "authors": [
+        {
+          "name": "Miguel Aguilera"
+        },
+        {
+          "name": "Pablo A. Morales"
+        },
+        {
+          "name": "Fernando E. Rosas"
+        },
+        {
+          "name": "Hideaki Shimazaki"
+        }
+      ],
+      "journal": "Nature Communications",
+      "year": null,
+      "citation_count": 11,
+      "url": "https://doi.org/10.1038/s41467-025-61475-w",
+      "abstract": "Higher-order interactions underlie complex phenomena in systems such as biological and artificial neural networks, but their study is challenging due to the scarcity of tractable …",
+      "is_published": true,
+      "impact_factor": null
+    }
+  ]
+}
